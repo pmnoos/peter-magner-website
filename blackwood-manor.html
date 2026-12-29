@@ -2,6 +2,14 @@
 <html lang="en-AU">
 <head>
 <meta charset="UTF-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P2YWDTFWG5"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-P2YWDTFWG5');
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Secret of Blackwood Manor | Audiobook by Peter Magner</title>
 <meta name="description" content="A Jack Mercer mystery audiobook. Hidden in 1645. Waiting ever since. 16 chapters, 3½ hours. Listen to Chapter 1 free.">
@@ -69,7 +77,7 @@ footer p{margin:0 0 6px}
 <p class="tag">Hidden in 1645. Waiting ever since.</p>
 <p class="facts">Audiobook, 16 chapters, about 3½ hours<br>Written by Peter Magner. Narrated by a digital voice.</p>
 <p class="price">A$7.99 <small>one payment, yours to keep</small></p>
-<a class="btn buy" data-buy href="index.html#contact">Coming soon: ask me about it</a>
+<a class="btn buy" data-buy href="https://payhip.com/b/TrB7l">Buy the audiobook</a>
 <a class="btn alt" href="#listen">Listen to Chapter 1 free</a>
 </div>
 </div></div>
@@ -92,7 +100,7 @@ footer p{margin:0 0 6px}
 <h2>Made for long journeys</h2>
 <p>Once the book is on your phone, tablet or computer, you don't need the internet to listen to it.</p>
 <ol>
-<li>Buy and download the book before you leave home, while you're on Wi-Fi. It's a large file, about 313 MB.</li>
+<li>Buy and download the book before you leave home, while you're on Wi-Fi. It's a large file, about 300 MB.</li>
 <li>Open the downloaded folder. The 16 chapters are numbered in order.</li>
 <li>Press play on Chapter 1 and enjoy the trip.</li>
 </ol>
@@ -102,7 +110,7 @@ footer p{margin:0 0 6px}
 <section class="end"><div class="wrap">
 <h2>Ready to visit Blackwood Manor?</h2>
 <p class="price">A$7.99 <small>16 chapters, about 3½ hours</small></p>
-<a class="btn buy" data-buy href="index.html#contact">Coming soon: ask me about it</a>
+<a class="btn buy" data-buy href="https://payhip.com/b/TrB7l">Buy the audiobook</a>
 <p class="text">More Jack Mercer mysteries are on the way.</p>
 </div></section>
 </main>
@@ -112,14 +120,9 @@ footer p{margin:0 0 6px}
 <p>© 2026 Peter Magner. All rights reserved.</p>
 </div></footer>
 <script>
-// PETER: paste your Payhip link between the quotes below.
-// Both buttons will then change to "Buy the audiobook".
-const BUY_LINK = "";
-
-if (BUY_LINK) document.querySelectorAll("[data-buy]").forEach(b => {
-  b.href = BUY_LINK;
-  b.textContent = "Buy the audiobook";
-});
+// Counts clicks on the Buy buttons in Google Analytics
+document.querySelectorAll("[data-buy]").forEach(b =>
+  b.addEventListener("click", () => gtag("event", "buy_click", { item_name: "The Secret of Blackwood Manor" })));
 </script>
 </body>
 </html>
